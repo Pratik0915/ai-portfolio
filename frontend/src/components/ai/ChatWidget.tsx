@@ -1,20 +1,21 @@
+import { useState } from "react";
+import { FaRobot } from "react-icons/fa";
+import ChatWindow from "./ChatWindow";
+
 const ChatWidget = () => {
+  const [open, setOpen] = useState(false);
+
   return (
-    <div
-      style={{
-        position: "fixed",
-        bottom: "20px",
-        right: "20px",
-        zIndex: 99999,
-        background: "red",
-        color: "white",
-        padding: "20px",
-        borderRadius: "10px",
-        fontWeight: "bold",
-      }}
-    >
-      CHAT WIDGET LOADED
-    </div>
+    <>
+      {open && <ChatWindow onClose={() => setOpen(false)} />}
+
+      <button
+        onClick={() => setOpen(true)}
+        className="fixed bottom-6 right-6 z-50 h-16 w-16 rounded-full bg-blue-600 text-white shadow-2xl hover:bg-blue-700 flex items-center justify-center transition-all duration-300 hover:scale-110"
+      >
+        <FaRobot size={30} />
+      </button>
+    </>
   );
 };
 
