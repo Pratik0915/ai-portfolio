@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "https://YOUR-RENDER-BACKEND-URL.onrender.com",
+  baseURL: "https://ai-portfolio-backend-u1nw.onrender.com",
   headers: {
     "Content-Type": "application/json",
   },
