@@ -1,0 +1,33 @@
+{
+  "name": "Pratik Raj Harsh",
+  "role": "AI Engineer",
+  "education": {
+    "degree": "B.E",
+    "branch": "Electronics and Telecommunication",
+    "university": "Savitribai Phule Pune University",
+    "graduation": "2027"
+  },
+  "skills": [
+    "Python",
+    "FastAPI",
+    "React",
+    "TypeScript",
+    "OpenCV",
+    "Machine Learning",
+    "LLMs",
+    "Groq",
+    "Git",
+    "GitHub"
+  ],
+  "projects": [
+   
+    {
+      "name": "Face Recognition Attendance System",
+      "description": "Attendance system using Python and OpenCV."
+    },
+    {
+      "name": "Jarvis AI Assistant",
+      "description": "Desktop AI assistant built using Python."
+    }
+  ]
+}

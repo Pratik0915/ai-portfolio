@@ -1,0 +1,33 @@
+Name: Pratik Raj Harsh
+
+Education:
+B.E in Electronics and Telecommunication Engineering
+Savitribai Phule Pune University
+Expected Graduation: 2027
+
+Skills:
+Python
+FastAPI
+React
+TypeScript
+OpenCV
+Machine Learning
+Large Language Models
+Groq API
+Git
+GitHub
+
+Projects:
+
+1. Face Recognition Attendance System
+- Built using Python and OpenCV.
+- Detects faces and marks attendance automatically.
+
+2. Jarvis AI Assistant
+- Desktop voice assistant.
+- Speech Recognition
+- AI conversations
+- Desktop automation
+
+Goal:
+Become an AI Engineer building intelligent AI-powered applications.
